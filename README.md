@@ -1,5 +1,5 @@
 # NotifyX — Multi-Channel Notification System
- 
+  
 NotifyX is a small, API-free demonstration of runtime polymorphism in Python.
 Email, SMS, WhatsApp, and push channels all provide the same operation,
 `send_notification(message)`, but each returns a channel-specific result.
